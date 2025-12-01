@@ -1,0 +1,15 @@
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.AssemblyInfoInputs.cache
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.AssemblyInfo.cs
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.csproj.CoreCompileInputs.cache
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.sourcelink.json
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\bin\Debug\net8.0\IBMSProject.exe
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\bin\Debug\net8.0\IBMSProject.deps.json
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\bin\Debug\net8.0\IBMSProject.runtimeconfig.json
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\bin\Debug\net8.0\IBMSProject.dll
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\bin\Debug\net8.0\IBMSProject.pdb
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.dll
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\refint\IBMSProject.dll
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.pdb
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\IBMSProject.genruntimeconfig.cache
+C:\Users\konra\source\repos\IBMSProject\IBMSProject\obj\Debug\net8.0\ref\IBMSProject.dll
